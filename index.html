@@ -412,7 +412,7 @@
 
         <a
           class="btn secondary"
-          href="https://mostro.network/app/"
+          href="https://app.mostro.network/"
           target="_blank" rel="noopener noreferrer"
         >
           Open Web App ↗
@@ -454,9 +454,8 @@
           <h3>MostroEuropa</h3>
 
           <p>
-            MostroEuropa brings together European users interested in learning
-            about Mostro, sharing experience, helping other users and
-            contributing to the ecosystem.
+            MostroEuropa runs an independent European coordinator and is part of the Mostro trusted community network.
+            We bring together users who want to trade Bitcoin peer-to-peer, share experience and contribute to the ecosystem.
           </p>
         </article>
 
@@ -478,34 +477,38 @@
     <div class="wrap">
       <div class="eyebrow">Get started</div>
       <h2>Connect to MostroEuropa.</h2>
-      <p class="lead">Choose your client, select the MostroEuropa coordinator, and explore its order book.</p>
+      <p class="lead">Choose your client, select MostroEuropa from the trusted nodes, and explore our order book. You will need a Lightning-compatible wallet to send or receive sats.</p>
+      <p><a href="https://mostro.community/" target="_blank" rel="noopener noreferrer">Explore the Mostro trusted community network ↗</a></p>
       <div class="note"><strong>Important:</strong> Mostro clients may display orders from different coordinators. Select <strong>MostroEuropa</strong> to see orders published through our coordinator. Always verify the coordinator public key.</div>
 
       <div class="card" style="margin-top:24px">
-        <div class="label">Recommended starting point · Beta</div>
+        <div class="label">Browser · Beta</div>
         <h3>Mostro Web App</h3>
-        <p>The official web app is currently in testing. Create a dedicated trading identity and securely back up your recovery phrase. You do not need to use your personal Nostr account.</p>
+        <p>Use the official Mostro App directly in a modern browser, without installing anything. It creates a dedicated trading identity for you; no registration or personal Nostr account is required.</p>
         <ol class="steps">
           <li>Open the Mostro Web App using the link below.</li>
-          <li>Create your trading account and safely store your recovery phrase. Never share it.</li>
-          <li>Open <strong>Settings → Mostro Node</strong>.</li>
-          <li>Select <strong>MostroEuropa</strong> from the coordinator list.</li>
+          <li>Securely back up your 12-word recovery phrase before trading. Never share it.</li>
+          <li>Open <strong>Settings → Network → Mostro Node</strong>.</li>
+          <li>Select <strong>MostroEuropa</strong> from the trusted nodes list (Europe). No manual public key entry is required.</li>
           <li>Return to the order book to browse available orders, create an order, or take an existing one.</li>
         </ol>
-        <div class="actions"><a class="btn primary" href="https://mostro.network/app/" target="_blank" rel="noopener noreferrer">Open Mostro Web App ↗</a></div>
+        <div class="actions"><a class="btn primary" href="https://app.mostro.network/" target="_blank" rel="noopener noreferrer">Open Mostro Web App ↗</a></div>
+        <p class="note"><strong>Moving from the old web address?</strong> Browser storage is separate for each domain. Back up your recovery phrase before switching, and keep access to the original browser profile until any active trades are completed. Do not assume that active trade history will automatically migrate.</p>
       </div>
 
       <div class="two" style="margin-top:18px">
         <article class="card">
-          <div class="label">Android</div>
-          <h3>Mostro Mobile</h3>
+          <div class="label">Android · Desktop</div>
+          <h3>Mostro App</h3>
+          <p>Install the current official Mostro App (2.x), available for Android, Windows and Linux. An unsigned iOS build is also available for sideloading.</p>
           <ol class="steps">
-            <li>Open <strong>Settings</strong> in Mostro Mobile.</li>
-            <li>Scroll to the <strong>Mostro</strong> section and tap the current node.</li>
-            <li>Choose <strong>Add Custom Node</strong>.</li>
-            <li>Paste the coordinator public key shown below. The name field is optional.</li>
-            <li>Confirm and select the new node.</li>
+            <li>Download and install the latest official release. On most Android devices, choose the arm64-v8a APK.</li>
+            <li>Open the app and securely back up your 12-word recovery phrase.</li>
+            <li>Open <strong>Settings → Network → Mostro Node</strong>.</li>
+            <li>Select <strong>MostroEuropa</strong> from the trusted nodes list (Europe).</li>
+            <li>Return to the order book and browse, create or take an order.</li>
           </ol>
+          <p>No manual node setup is needed. The older Mostro Mobile (1.x) client is deprecated.</p>
           <div class="actions"><a class="btn secondary" href="https://github.com/MostroP2P/app/releases/latest" target="_blank" rel="noopener noreferrer">Official app releases ↗</a></div>
         </article>
         <article class="card">
@@ -525,7 +528,7 @@
         <div class="label">Coordinator verification</div>
         <h3>MostroEuropa public key</h3>
         <div class="npub">npub1mg36x8t42usn32upfxg35ppzfqf2xj76v7w2hf7trqj0ma79jtkqrj3q9m</div>
-        <p>Verify the public key rather than relying on the display name alone. If your client requires relay configuration, use the following public Nostr relays:</p>
+        <p>The official Mostro App already includes MostroEuropa in its trusted nodes. Verify the public key rather than relying on the display name alone. If your client requires manual relay configuration, use the following public Nostr relays:</p>
         <ul class="relay-list"><li>wss://relay.mostro.network</li><li>wss://mostro-p2p.tech</li><li>wss://relay.shadowbip.com</li></ul>
       </div>
 
@@ -534,6 +537,8 @@
           <div class="label">Order book</div>
           <h3>Browse or create an order</h3>
           <p>If you see a suitable order, you can choose to take it. If there is no suitable order, you can create your own and wait for another trader. Available orders depend on current activity and liquidity; a match is not guaranteed.</p>
+          <p>Trade sats against supported European currencies or supported alternatives such as USDT, USDC, BTC, L-BTC and R-BTC. Bitcoin settlement through Mostro uses Lightning; other payment legs are arranged directly between traders. Always agree on the payment method and network before sending funds. Available currencies, fees and limits are shown in the app.</p>
+          <div class="actions"><a class="btn secondary" href="MostroEuropa_Trading_Guide_EN.pdf" target="_blank" rel="noopener noreferrer">MostroEuropa trading guide (PDF) ↗</a></div>
         </article>
         <article class="card">
           <div class="label">Need a hand?</div>
@@ -543,7 +548,7 @@
         </article>
       </div>
 
-      <div class="note">The Mostro application and protocol are developed by the independent Mostro project. MostroEuropa is a separate community and does not develop or distribute the official app. The web app is beta software; interfaces and availability may change.</div>
+      <div class="note">The Mostro application and protocol are developed by the independent Mostro project. MostroEuropa is a separate community and does not develop or distribute the official app. The official app is beta software; interfaces and availability may change. Download software only from official sources and verify the coordinator public key.</div>
     </div>
   </section>
 
@@ -559,11 +564,7 @@
         <h2>Talk with the community.</h2>
 
         <p>
-          Our SimpleX community is the main place for discussion,
-          user-to-user help, project news and information about using Mostro.
-          Join without a phone number or email address, with end-to-end encrypted group chats.
-          New contributors and people curious about the protocol are welcome.
-          Public order announcements remain available on Nostr.
+          Join our community on SimpleX or Armada (Nostr). SimpleX Community &amp; Support is for discussion, user-to-user help and project news; our separate read-only Live Orders channel is for order announcements. SimpleX does not require a phone number or email address. Armada is our Nostr-based community space. New contributors and curious Bitcoiners are welcome. Public order announcements also remain available on Nostr.
         </p>
 
         <div class="actions">
@@ -574,8 +575,12 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            Open SimpleX community
+            SimpleX Community &amp; Support
           </a>
+
+          <a class="btn" href="https://smp4.simplex.im/c#_avnmoL9qdvvzOB2Bn3KBlTO0UeTnF261ISpOGCnKNM" target="_blank" rel="noopener noreferrer">SimpleX Live Orders ↗</a>
+
+          <a class="btn" href="https://armada.buzz/invite/naddr1qvzqqqyzz5pzqdm6k6lnlffk0pqkyxw8f90qahhuz6fh03tz74pg7yaszd2kg8cmqqqqwt70q9#BAADAQID1tuxAiCbOSIcLfMfg6I7JA" target="_blank" rel="noopener noreferrer">Join Armada (Nostr) ↗</a>
 
           <a
             class="btn"
