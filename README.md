@@ -24,7 +24,9 @@ EUR · GBP · CHF · PLN · CZK · HUF · RON · SEK · DKK · NOK · ISK · ALL
 
 ## Relays
 
-MostroEuropa uses multiple Nostr relays:
+MostroEuropa uses multiple Nostr relays to ensure connectivity, redundancy and decentralization. The inclusion of a relay does not imply ownership, affiliation or endorsement.
+
+Available relays:
 
 `wss://relay.mostro.network`
 
@@ -38,8 +40,14 @@ https://mostroeuropa.github.io/
 
 ## Community
 
-**Telegram:**  
-https://t.me/MostroEuropaCommunity
+**SimpleX Community & Support:**  
+https://smp4.simplex.im/g#iK1XkR7PQtCnzgB8qD0x0n00wxMbXP6qD7854xp6EXE
+
+**SimpleX Live Orders:**  
+https://smp4.simplex.im/c#_avnmoL9qdvvzOB2Bn3KBlTO0UeTnF261ISpOGCnKNM
+
+**Armada:**  
+https://armada.buzz/invite/naddr1qvzqqqyzz5pzqdm6k6lnlffk0pqkyxw8f90qahhuz6fh03tz74pg7yaszd2kg8cmqqqqwt70q9#BAADAQID1tuxAiCbOSIcLfMfg6I7JA
 
 **Nostr:**  
 `npub1yag9ggwzdrekxput74qq66p88wv8r68r2f3lm3znycqqyh408ufs7htp3e`
